@@ -147,4 +147,14 @@ Utility to extract infos out of a path
 - get name of the executing file (module name)
 - get parent directory of the executing file 
 - get a generic path without the module directory
-- 
+- get the relative directory of a path based from a path
+- replace "\\" to "/" ("YEN" due to asian encoding)
+- Canonicalize paths (removes "." and "..")
+- Canonicalize path from "/"
+
+### BitAccess
+A wrapper to bit values (set/get bit)
+
+**newbase:** wipe (srly?)
+
+### 
