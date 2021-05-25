@@ -157,4 +157,6 @@ A wrapper to bit values (set/get bit)
 
 **newbase:** wipe (srly?)
 
-### 
+### IStringInfo
+An interface that implementes a function to retrive the type information of a pointer
+
