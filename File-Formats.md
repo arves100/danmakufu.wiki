@@ -19,6 +19,7 @@ x bytes: content of the record, take the previous 4 bytes for the length
 ### Types of record buffers
 
 | Name | Number | Description |
+| -------- | --- | ------------------------ |
 | No Entry | -2 | No content in this entry |
 | Unknown | -1 | The entry type is not known |
 | Boolean | 1 | The entry is a boolean (1 byte) |
