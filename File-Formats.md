@@ -121,6 +121,7 @@ Danmakufu doesn't offer direct modifications of the window width or height troug
 This value detactes the default speed of the game
 
 | Name | Value | Description |
+| ----- | ---- | ----------- |
 | Normal | 0 | Runs the game in normal speed |
 | 1/2 | 1 | Runs the game at half the speed |
 | 1/3 | 2 | Runs the game at one third of the speed |
